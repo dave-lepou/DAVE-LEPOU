@@ -1,4 +1,6 @@
-# Talofa, I'm Dave 👋
+![Dave's Home Banner](https://cwrxiqywmskvzfhcffhl.supabase.co/storage/v1/object/public/Portfolio%20files/4371.png)
+
+# Talofa, I'm Dave 🌺
 
 Full-stack web developer, Dev Academy Aotearoa graduate (December 2026), proud Father to two beautiful gems👦🏽👧🏽 (my why🫶🏽) and son of the Pasefika.
 
