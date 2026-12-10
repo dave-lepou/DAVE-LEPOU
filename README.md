@@ -8,8 +8,8 @@ After 13 years leading teams and coaching people in the military I took a leap o
 ## 🔨 What I'm building
 - **KinTree** (in progress): an app for before and after school care and holiday programmes in Aotearoa, built with React, React Native and Supabase, with data sovereignty and children's privacy at its core.
 - **Taste of the Pasefika**: My first fullstack assessment, turned personal project which i've shipped 🎉! This is a hub for a collection of classic Polynesian recipes where people can read, add and even share their memories! [[Taste of the Pasefika link](https://tastes-of-the-pasefika.onrender.com)]
-- **Waggle**: my final group project at Dev Academy, built by an awesome small agile team (with my classmates Kath and Trav) where I was product owner. This app allows pet owners to find and patch their pets with others to organise playdates!
-- **Dave's Detour**: my portfolio and learning journal, built with React and Supabase. This started as a static HTML page for an assessment early in my Dev journey and now, with all my Dev Academy Aoteroa learning (plus my learning outside of study 🤓), i was able to ship something i'm extremely proud of 🙌🏽.
+- **Waggle**: my final group project at Dev Academy, built by an awesome small agile team (with my classmates Kath and Trav) where I was product owner. This app allows pet owners to find and match their pets with others to organise playdates!
+- **Dave's Detour**: my portfolio and learning journal, built with React and Supabase. This started as a static HTML page for an assessment early in my Dev journey and now, with all my Dev Academy Aotearoa learning (plus my learning outside of study 🤓), i was able to ship something i'm extremely proud of 🙌🏽.
 
 ## 🧰 Tech I work with
 JavaScript, TypeScript, React, React Native, Node.js, Express, Motion, SQL, SQLite, Supabase (PostgreSQL), Auth0, Vitest, Git, Postman
