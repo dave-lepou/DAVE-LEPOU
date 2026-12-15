@@ -21,7 +21,7 @@ Next.js, Playwright, agentic coding with OpenCode, using AI agents to support my
 
 
 ## 🤝 How I work
-I'm a big believer in Agile: people first, working software, constant feedback. I enjoy pair programming, clear communication and helping teammates grow.
+I'm a huge believer for Agile practices and methodologies, advocating for people first, working software and constant feedback. I enjoy pair programming, clear communication and helping teammates grow.
 
 ## 📫 Say hello
 [[LinkedIn link](https://www.linkedin.com/in/david-lepou-1a981b449/)] | [[Portfolio link](https://dave-lepou.github.io/daves-detour/)]
