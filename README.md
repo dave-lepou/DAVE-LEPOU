@@ -15,7 +15,7 @@ After 13 years leading teams and coaching people in the military I took a leap o
 <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,sqlite,postgres,supabase,vitest,git,postman" height="32" alt="tech stack icons" />
 
 ## 🌱 Currently learning
-<img src="https://skillicons.dev/icons?i=nextjs,playwright,cs,dotnet" height="32" alt="learning icons" />
+<img src="https://skillicons.dev/icons?i=nextjs,cs,dotnet" height="32" alt="learning icons" />
 
 Next.js, Playwright, agentic coding with OpenCode, using AI agents to support my app design, learning and productivity. And thanks to a fellow classmate, I'm starting C#/.NET learning 💪🏽
 
