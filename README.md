@@ -12,10 +12,13 @@ After 13 years leading teams and coaching people in the military I took a leap o
 - **Dave's Detour**: my portfolio and learning journal, built with React and Supabase. This started as a static HTML page for an assessment early in my Dev journey and now, with all my Dev Academy Aotearoa learning (plus my learning outside of study 🤓), i was able to ship something i'm extremely proud of 🙌🏽.
 
 ## 🧰 Tech I work with
-JavaScript, TypeScript, React, React Native, Node.js, Express, Motion, SQL, SQLite, Supabase (PostgreSQL), Auth0, Vitest, Git, Postman
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,sqlite,postgres,supabase,auth0,vitest,git,postman" height="32" alt="tech stack icons" />
 
 ## 🌱 Currently learning
-Next.js, Playwright, agentic coding with OpenCode, using AI agents to support my app design, learning and productivity. And thanks to a fellow classmate, i'm starting C#/.NET learning 💪🏽
+<img src="https://skillicons.dev/icons?i=nextjs,playwright,cs,dotnet" height="32" alt="learning icons" />
+
+Next.js, Playwright, agentic coding with OpenCode, using AI agents to support my app design, learning and productivity. And thanks to a fellow classmate, I'm starting C#/.NET learning 💪🏽
+
 
 ## 🤝 How I work
 I'm a big believer in Agile: people first, working software, constant feedback. I enjoy pair programming, clear communication and helping teammates grow.
